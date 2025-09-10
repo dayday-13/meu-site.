@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Validação de E-mail</title>
+    <script>
+        function validarEmail() {
+            var email = document.getElementById("email").value;
+            var padrao = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (padrao.test(email)) {
+                alert("E-mail válido!");
+            } else {
+                alert("E-mail inválido!");
+            }
+        }
+    </script>
+</head>
+<body>
+    <h2>Validação de E-mail</h2>
+    <input type="text" id="email" placeholder="Digite seu e-mail">
+    <button onclick="validarEmail()">Validar</button>
+</body>
+</html>
